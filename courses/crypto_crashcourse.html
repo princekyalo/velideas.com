@@ -1908,6 +1908,11 @@
         © 2026 Velideas. All rights reserved.
     </footer>
 
+
+
+
+
+
     <script>
 
         /* THEME MANAGEMENT */
@@ -1917,7 +1922,9 @@
         const savedTheme = localStorage.getItem("velideas-theme");
         const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
-        root.dataset.theme = savedTheme || (prefersDark?"dark": "light");
+        root.dataset.theme = savedTheme || "light";
+        
+        
 
         document.getElementById("themeToggle").addEventListener("click", ()=> {
             root.dataset.theme = root.dataset.theme === "dark"?"light": "dark";

@@ -1514,8 +1514,8 @@
 
             const savedTheme = localStorage.getItem("velideas-theme");
 
-            const systemDark = window.matchMedia &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches;
+            *//const systemDark = window.matchMedia &&
+            *//window.matchMedia("(prefers-color-scheme: dark)").matches;
 
             function applyTheme(theme) {
                 root.setAttribute("data-theme", theme);
@@ -1540,7 +1540,7 @@
                 );
             }
 
-            applyTheme(savedTheme || (systemDark ? "dark": "light"));
+            applyTheme(savedTheme || "light");
 
             toggle.addEventListener("click", function () {
                 const current = root.getAttribute("data-theme");
