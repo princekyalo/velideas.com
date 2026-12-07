@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Velideas by email, phone or WhatsApp, join our community, and follow us on TikTok and YouTube.">
+    <meta name="theme-color" content="#F0F0F6">
+    <title>Contact Us — Velideas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="resources/stylesheets/index.css">
+
+    <style>
+        body { margin: 0; background: var(--home-bg); }
+        .home-page { overflow: clip; min-height: 100vh; }
+        .contact-hero { padding: 80px 0 50px; text-align: center; }
+        .home-page .contact-hero h1 { color: var(--home-ink); font-size: clamp(2.4rem,6vw,4rem); margin-bottom: 18px; }
+        .home-page .contact-hero p { max-width: 540px; margin: 0 auto; font-size: 15px; }
+        .contact-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+        .contact-grid.two { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .contact-card { display: flex; flex-direction: column; padding: 29px; border: 1px solid var(--home-border); border-radius: 23px; background: var(--home-surface); transition: .25s ease; overflow-wrap: anywhere; }
+        .contact-card:hover { transform: translateY(-5px); box-shadow: var(--home-shadow-hover); }
+        .contact-label { font-family: var(--home-data); font-size: 12px; color: var(--home-primary); margin-bottom: 20px; }
+        .home-page .contact-card h3 { color: var(--home-ink); font-size: 19px; }
+        .contact-action { margin-top: auto; color: var(--home-primary); font-size: 12px; font-weight: 700; }
+        .contact-community { margin: 60px 0; }
+        .contact-follow { padding-bottom: 70px; }
+        .home-page .contact-follow h2 { color: var(--home-ink); text-align: center; margin-bottom: 30px; }
+        .home-page .contact-note { font-size: 12px; text-align: center; margin: 22px 0 0; }
+        @media (max-width: 800px) {
+            .contact-grid, .contact-grid.two { grid-template-columns: minmax(0,1fr); }
+            .contact-hero { padding: 55px 0 35px; }
+        }
+        .home-page .footer-links { flex-direction: row; flex-wrap: wrap; gap: 12px 20px; }
+    </style>
+</head>
+
+<body>
+    <div class="home-page">
+
+        <!-- NAVIGATION -->
+
+        <nav class="home-navbar" aria-label="Main navigation">
+            <div class="home-nav-inner">
+
+                <a href="index.html" class="home-brand" aria-label="Velideas home">
+                    <span class="home-brand-name">Velideas</span>
+                </a>
+
+                <div class="home-nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="tools.html">Tools</a>
+                </div>
+
+                <div class="home-nav-actions">
+                    <button class="home-theme-toggle"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Switch to dark theme"
+                        title="Change theme">
+                        <span id="themeIcon" aria-hidden="true">☾</span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+
+        <main>
+            <header class="contact-hero">
+                <div class="container">
+                    <span class="eyebrow">Contact us</span>
+                    <h1>Let’s talk.</h1>
+                    <p>Have a question about our courses, tools or mentorship? Choose whichever way suits you best.</p>
+                </div>
+            </header>
+
+            <section class="container" aria-label="Direct contact">
+                <div class="contact-grid">
+                    <a class="contact-card" href="mailto:princekyalo300@gmail.com">
+                        <span class="contact-label">Email</span>
+                        <h3>princekyalo300@gmail.com</h3>
+                        <p>For questions, partnerships and privacy requests.</p>
+                        <span class="contact-action">Send an email →</span>
+                    </a>
+                    <a class="contact-card" href="tel:+254795762211">
+                        <span class="contact-label">Phone</span>
+                        <h3>+254 795 762211</h3>
+                        <p>Call us directly. International rates may apply.</p>
+                        <span class="contact-action">Call now →</span>
+                    </a>
+                    <a class="contact-card" href="https://wa.me/254795762211" target="_blank" rel="noopener">
+                        <span class="contact-label">WhatsApp</span>
+                        <h3>Chat with us</h3>
+                        <p>Send a message about courses or mentorship.</p>
+                        <span class="contact-action">Open WhatsApp →</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="container contact-community">
+                <div class="final-cta">
+                    <h2>Join our WhatsApp community.</h2>
+                    <p>Learn and connect with other people on the same journey.</p>
+                    <a href="https://chat.whatsapp.com/HOMSQaZaWGq9oCeK3Z9dzS" class="home-btn" target="_blank" rel="noopener">Join the community <span>→</span></a>
+                </div>
+            </section>
+
+            <section class="container contact-follow">
+                <h2>Follow our content.</h2>
+                <div class="contact-grid two">
+                    <a class="contact-card" href="https://www.tiktok.com/@velideas_crypto" target="_blank" rel="noopener">
+                        <span class="contact-label">TikTok</span>
+                        <h3>School of Crypto</h3>
+                        <p>@velideas_crypto</p>
+                        <span class="contact-action">Follow on TikTok →</span>
+                    </a>
+                    <a class="contact-card" href="https://www.youtube.com/@schoolofcrypto" target="_blank" rel="noopener">
+                        <span class="contact-label">YouTube</span>
+                        <h3>Velideas Crypto Academy</h3>
+                        <p>@schoolofcrypto</p>
+                        <span class="contact-action">Visit our channel →</span>
+                    </a>
+                </div>
+                <p class="contact-note">We will never ask for your passwords, PINs or wallet recovery phrases. Beware of people impersonating us.</p>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+
+        <footer class="home-footer">
+            <div class="container">
+
+                <div class="footer-inner">
+
+                    <div>
+                        <div class="footer-brand">
+                            Velideas
+                        </div>
+                        <div class="footer-copy">
+                            Move quicker through your financial journey.
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="courses.html">Courses</a>
+                        <a href="blogs.html">Blogs</a>
+                        <a href="tools.html">Tools</a>
+                        <a href="contact.html" aria-current="page">Contact Us</a>
+                        <a href="terms.html">Terms &amp; Conditions</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                    </div>
+
+                </div>
+
+
+                <div class="footer-bottom">
+                    <span>© 2026 Velideas. All rights reserved.</span>
+                    <span>Learn. Analyze. Progress.</span>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+    (function () {
+        var root = document.documentElement;
+        var toggle = document.getElementById("themeToggle");
+        var icon = document.getElementById("themeIcon");
+        var meta = document.querySelector('meta[name="theme-color"]');
+
+        function apply(theme) {
+            var dark = theme === "dark";
+            var label = dark ? "Switch to light theme" : "Switch to dark theme";
+            root.setAttribute("data-theme", theme);
+            icon.textContent = dark ? "☀" : "☾";
+            toggle.setAttribute("aria-label", label);
+            toggle.setAttribute("title", label);
+            meta.setAttribute("content", dark ? "#080A0F" : "#F0F0F6");
+        }
+
+        var saved = null;
+        try { saved = localStorage.getItem("velideas-theme"); } catch (e) {}
+        apply(saved || "light");
+
+        toggle.addEventListener("click", function () {
+            var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+            try { localStorage.setItem("velideas-theme", next); } catch (e) {}
+            apply(next);
+        });
+    })();
+    </script>
+</body>
+</html>
