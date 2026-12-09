@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,202 +14,240 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
-    
-    
+
+
     <link rel="stylesheet" href="resources/stylesheets/tools.css">
     <script src="resources/scripts/tools.js"></script>
 
+
+
+
+
+
+    <!-- GOOGLE CONSENT MODE: DEFAULT DENIED -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            window.dataLayer.push(arguments);
+        }
+
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied',
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'functionality_storage': 'denied',
+            'personalization_storage': 'denied',
+            'security_storage': 'granted',
+            'wait_for_update': 500
+        });
+
+        gtag('js', new Date());
+    </script>
     
+    
+
+    <!-- COOKIE CONSENT MANAGER -->
+    <script defer src="./cookie-consent.js?v=2"></script>
+
+
+
+
+
+
 </head>
 
 <body>
 
-<div class="tools-page">
+    <div class="tools-page">
 
-    <!-- NAVIGATION -->
+        <!-- NAVIGATION -->
 
-    <nav class="home-navbar" aria-label="Main navigation">
-        <div class="home-nav-inner">
+        <nav class="home-navbar" aria-label="Main navigation">
+            <div class="home-nav-inner">
 
-            <a href="index.html" class="home-brand" aria-label="Velideas home">
-                <span class="home-brand-name">Velideas</span>
-            </a>
+                <a href="index.html" class="home-brand" aria-label="Velideas home">
+                    <span class="home-brand-name">Velideas</span>
+                </a>
 
-            <div class="home-nav-links">
-                <a href="index.html">Home</a>
-                <a href="courses.html">Courses</a>
-                <a href="blogs.html" >Blogs</a>
-                <a href="tools.html" class="active" aria-current="page">Tools</a>
-            </div>
+                <div class="home-nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="tools.html" class="active" aria-current="page">Tools</a>
+                </div>
 
-            <div class="home-nav-actions">
-                <button class="home-theme-toggle"
+                <div class="home-nav-actions">
+                    <button class="home-theme-toggle"
                         id="themeToggle"
                         type="button"
                         aria-label="Switch to dark theme"
                         title="Change theme">
-                    <span id="themeIcon" aria-hidden="true">☾</span>
-                </button>
+                        <span id="themeIcon" aria-hidden="true">☾</span>
+                    </button>
+                </div>
+
             </div>
-
-        </div>
-    </nav>
+        </nav>
 
 
-    <!-- MAIN CONTENT -->
+        <!-- MAIN CONTENT -->
 
-    <main class="tools-main">
+        <main class="tools-main">
 
-        <section class="tools-section">
+            <section class="tools-section">
 
-            <div class="container">
+                <div class="container">
 
-                <!-- PAGE TITLE -->
+                    <!-- PAGE TITLE -->
 
-                <header class="tools-header">
+                    <header class="tools-header">
 
-                    <span class="tools-eyebrow">
-                        Knowledge & Insights
-                    </span>
+                        <span class="tools-eyebrow">
+                            Knowledge & Insights
+                        </span>
 
-                    <h1> Try our free tools</h1>
+                        <h1> Try our free tools</h1>
 
-                    <p>
-                        Explore financial tools that give  you actionable insights to help you make
-                        more informed financial decisions.
-                    </p>
+                        <p>
+                            Explore financial tools that give  you actionable insights to help you make
+                            more informed financial decisions.
+                        </p>
 
-                </header>
+                    </header>
 
 
-                <!-- BLOG CARDS -->
+                    <!-- BLOG CARDS -->
 
-                <div class="tools-grid">
+                    <div class="tools-grid">
 
-                    <!-- BLOG CARD 1 -->
+                        <!-- BLOG CARD 1 -->
 
-                    <article class="tools-card">
+                        <article class="tools-card">
 
-                        <div class="tools-image">
+                            <div class="tools-image">
 
-                            <img
+                                <img
                                 src="images/forex-basics.jpg"
                                 alt="Positioon sizing calculator"
                                 loading="lazy"
                                 onerror="this.classList.add('image-error')"
-                            >
+                                >
 
-                        </div>
+                            </div>
 
-                        <div class="tools-content">
+                            <div class="tools-content">
 
-                            <span class="tools-category">
-                                position sizing calculator
-                            </span>
+                                <span class="tools-category">
+                                    position sizing calculator
+                                </span>
 
-                            <h2>x</h2>
+                                <h2>x</h2>
 
-                            <p>
+                                <p>
 
-                            </p>
+                                </p>
 
-                            <a href="./tools/position_sizing.html"
-                               class="tools-read-more">
+                                <a href="./tools/position_sizing.html"
+                                    class="tools-read-more">
 
-                                Open <span>→</span>
+                                    Open <span>→</span>
 
-                            </a>
+                                </a>
 
-                        </div>
+                            </div>
 
-                    </article>
+                        </article>
 
 
-                    <!-- BLOG CARD 2 -->
+                        <!-- BLOG CARD 2 -->
 
-                    <article class="tools-card">
+                        <article class="tools-card">
 
-                        <div class="tools-image">
+                            <div class="tools-image">
 
-                            <img
+                                <img
                                 src="images/stock-market.jpg"
                                 alt="Stock market and investing"
                                 loading="lazy"
                                 onerror="this.classList.add('image-error')"
-                            >
+                                >
 
-                        </div>
+                            </div>
 
-                        <div class="tools-content">
+                            <div class="tools-content">
 
-                            <span class="tools-category">
-                                Stop loss calculator
-                            </span>
+                                <span class="tools-category">
+                                    Stop loss calculator
+                                </span>
 
-                            <h2></h2>
+                                <h2></h2>
 
-                            <p>
-Improve your risk analysis through proper stop loss
-                            </p>
+                                <p>
+                                    Improve your risk analysis through proper stop loss
+                                </p>
 
-                            <a href="./tools/stop_loss_calculator.html"
-                               class="tools-read-more">
+                                <a href="./tools/stop_loss_calculator.html"
+                                    class="tools-read-more">
 
-                                Open <span>→</span>
+                                    Open <span>→</span>
 
-                            </a>
+                                </a>
 
-                        </div>
+                            </div>
 
-                    </article>
+                        </article>
 
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer class="home-footer">
-
-        <div class="container">
-
-            <div class="footer-inner">
-
-                <div>
-                    <div class="footer-brand">Velideas</div>
-
-                    <div class="footer-copy">
-                        Move quicker through your financial journey.
                     </div>
+
                 </div>
 
-                <div class="footer-links">
-                    <a href="index.html">Home</a>
-                    <a href="courses.html">Courses</a>
-                    <a href="toolss.html">Blogs</a>
-                    <a href="tools.html">Tools</a>
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer class="home-footer">
+
+            <div class="container">
+
+                <div class="footer-inner">
+
+                    <div>
+                        <div class="footer-brand">
+                            Velideas
+                        </div>
+
+                        <div class="footer-copy">
+                            Move quicker through your financial journey.
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="courses.html">Courses</a>
+                        <a href="toolss.html">Blogs</a>
+                        <a href="tools.html">Tools</a>
+                    </div>
+
+                </div>
+
+                <div class="footer-bottom">
+
+                    <span>© 2026 Velideas. All rights reserved.</span>
+
+                    <span>Learn. Analyze. Progress.</span>
+
                 </div>
 
             </div>
 
-            <div class="footer-bottom">
+        </footer>
 
-                <span>© 2026 Velideas. All rights reserved.</span>
-
-                <span>Learn. Analyze. Progress.</span>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-</div>
+    </div>
 
 
 
